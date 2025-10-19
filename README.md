@@ -73,3 +73,4 @@ We’re committed to creating an inclusive and respectful community. Please adhe
 
 Thank you for joining us! Let's make Hacktoberfest 2024 a memorable and impactful event. Happy Hacking! 🎉
 ```
+#new line
